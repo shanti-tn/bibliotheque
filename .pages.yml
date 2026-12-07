@@ -15,8 +15,10 @@ content:
     view:
       fields: [title, theme, region, date, published]
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: published
         label: Publié
@@ -89,7 +91,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: title
+      sort: [title]
+      default:
+        sort: title
+        order: asc
     fields:
       - name: title
         label: Nom du thème
@@ -107,7 +112,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: title
+      sort: [title]
+      default:
+        sort: title
+        order: asc
     fields:
       - name: title
         label: Nom de la région
