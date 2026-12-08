@@ -24,8 +24,6 @@ mots_cles:
   - artisanat
   - tourisme
 ---
-<!-- À VÉRIFIER : (1) cofinancement AICS et CNH Industrial non mentionné, selon la règle C-012 : à ajouter seulement si l’équipe le demande ; (2) l’équipe terrain SHANTI et APAD n’est pas nommée, selon la règle C-006 : à confirmer ; (3) le film cité dans les notes : faut-il l’intégrer ou mettre un lien ? ; (4) les territoires cités (Sfax, Mahdia, Siliana, Tozeur) sont-ils les seuls du projet ? -->
-
 Pendant quatre ans, 100 micro, petites et moyennes entreprises artisanales, agricoles et touristiques, à Sfax, Mahdia, Siliana et Tozeur, ont bénéficié d'un accompagnement visant à consolider leurs activités et à renforcer leur résilience.
 
 Comment renforcer une entreprise sans partir de sa réalité ? C’est autour de cette question que SHANTI et l’APAD ont construit une démarche de proximité, fondée sur l’écoute, le suivi individualisé et la mise en relation avec les ressources disponibles dans les territoires.
@@ -70,5 +68,7 @@ Au fil de ces deux journées, les entreprises ont pu gagner en visibilité, pré
 Cet accompagnement s'est également appuyé sur la mobilisation d'un réseau d'acteurs économiques, financiers et techniques : l'UNFT, Taycir Microfinance, Enda Tamweel, la Chambre de Commerce et d'Industrie de Sfax, la BFPME, Attijari Bank, le CTAB, PACKTEC, le Centre ELIFE Siliana, les Centres d'Affaires et l'expert Ali Nekhili.
 
 Ces collaborations ont contribué à rapprocher les entreprises des dispositifs de financement, des compétences et des opportunités disponibles dans leur environnement.
+
+Le projet SUMUD a été cofinancé par l’Agence italienne pour la coopération au développement (AICS) et par CNH Industrial.
 
 **100 entreprises accompagnées, plus de 160 visites de terrain, plus de 300 séances d'accompagnement et 40 visites d'échange :** derrière ces chiffres, des parcours individuels, des rencontres et des dynamiques collectives qui contribuent à renforcer les initiatives économiques locales.
