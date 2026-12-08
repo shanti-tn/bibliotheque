@@ -1,15 +1,14 @@
 ---
-published: false
-title: SUMUD, partir des besoins de chaque entreprise
+published: true
+title: 100 entreprises, quatre années d'accompagnement au plus près des territoires
 date: 2026-11-26
 theme: ESS
 region: Grand Tunis
 resume: >-
-  Avec SUMUD, des micro, petites et moyennes entreprises artisanales, agricoles
-  et touristiques ont construit chacune leur plan à partir d’une question simple
-  : de quoi avez-vous besoin ? Le 15 novembre, rue du Niger à Tunis, une
-  vingtaine d’entre elles présentaient leurs produits et leurs savoir-faire au
-  public.
+  Pendant quatre ans, 100 entreprises artisanales, agricoles et touristiques ont
+  bénéficié d’un accompagnement au plus près de leurs besoins. Le 15 novembre,
+  une vingtaine d’entre elles ont présenté leurs produits et leurs savoir-faire
+  au public lors de Signature Tounsiya, rue du Niger à Tunis.
 image: /assets/img/articles/signature-tounsiya-tunis-stand.jpg
 image_alt: >-
   Dans la cour, sous les guirlandes, une visiteuse un café à la main échange
