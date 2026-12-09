@@ -65,9 +65,11 @@ Au fil de ces deux journées, les entreprises ont pu gagner en visibilité, pré
 
 *Un atelier pratique, pendant la journée.*
 
-Cet accompagnement s'est également appuyé sur la mobilisation d'un réseau d'acteurs économiques, financiers et techniques : l'UNFT, Taycir Microfinance, Enda Tamweel, la Chambre de Commerce et d'Industrie de Sfax, la BFPME, Attijari Bank, le CTAB, PACKTEC, le Centre ELIFE Siliana, les Centres d'Affaires et l'expert Ali Nekhili.
+Cet accompagnement s’est également appuyé sur la mobilisation d’un réseau d’acteurs économiques, financiers et techniques : l’UNFT, Taycir Microfinance, Enda Tamweel, la Chambre de Commerce et d’Industrie de Sfax, la BFPME, Attijari Bank, le CTAB, PACKTEC, le Centre ELIFE Siliana, les Centres d’Affaires et l’expert Ali Nekhili.
 
-Ces collaborations ont contribué à rapprocher les entreprises des dispositifs de financement, des compétences et des opportunités disponibles dans leur environnement.
+Aux côtés de l’APAD, SHANTI a également appuyé l’élaboration de 100 plans de résilience, permettant aux entreprises accompagnées d’accéder à un total de **1 755 000 TND de subventions** pour leur mise en œuvre.
+
+Ces collaborations ont contribué à rapprocher les entreprises des dispositifs de financement, des compétences et des opportunités disponibles dans leur environnement, tout en renforçant leur ancrage dans les écosystèmes locaux.
 
 Le projet SUMUD a été cofinancé par l’Agence italienne pour la coopération au développement (AICS) et par CNH Industrial.
 
