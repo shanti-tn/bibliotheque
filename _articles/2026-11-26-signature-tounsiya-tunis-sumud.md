@@ -71,4 +71,4 @@ Ces collaborations ont contribué à rapprocher les entreprises des dispositifs 
 
 Le projet SUMUD a été cofinancé par l’Agence italienne pour la coopération au développement (AICS) et par CNH Industrial.
 
-**100 entreprises accompagnées, plus de 160 visites de terrain, plus de 300 séances d'accompagnement et 40 visites d'échange :** derrière ces chiffres, des parcours individuels, des rencontres et des dynamiques collectives qui contribuent à renforcer les initiatives économiques locales.
+![](/assets/img/articles/dsc-0886.jpg)
