@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: 100 entreprises, quatre années d'accompagnement au plus près des territoires
 date: 2026-11-26
 theme: ESS
