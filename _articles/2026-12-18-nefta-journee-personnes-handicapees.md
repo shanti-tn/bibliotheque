@@ -16,17 +16,6 @@ mots_cles:
   - TAGHYIR
 published: false
 ---
-<!-- À VÉRIFIER :
-1. Le rapport lié à la fiche (Word sur le OneDrive de Bahija) n'a pas pu être ouvert : l'article repose uniquement sur la case « Déroulé » de la fiche 1. Si le rapport contient d'autres éléments (nombre de participant·es, contenu de la formation), les transmettre.
-2. Nom du centre : la fiche écrit « Essouni », « Essonni » et, en fiche 5, « Al Sunni ». J'ai retenu « Abou Ali Essouni », comme dans l'article Trai'ELLE. À confirmer.
-3. Lieu de la formation du 30 novembre : j'ai écrit « au Centre Abou Ali Essouni » d'après la case « Lieu » de la fiche. À confirmer.
-4. Date et lieu de la cérémonie de clôture (jour 3) : non précisés dans la fiche, donc absents de l'article. Les donner si on veut les ajouter.
-5. Clôture : la fiche dit que les enfants y « ont assisté via diverses performances ». J'ai compris qu'ils et elles se sont produit·es sur scène. Quel type de prestations (chant, danse, théâtre…) ?
-6. Personne qui a animé la formation (photo de la présentation) : nom et fonction, pour la légende si on souhaite la nommer.
-7. Partenaires : « les centres d'éducation spécialisés de l'État de Tizouar » lu comme « du gouvernorat de Tozeur » ; « l'administration régionale pour les affaires sociales » rendue par « la direction régionale des affaires sociales » ; « Dar Al-Thaqafa Mustapha Nefta » rendue par « la maison de la culture de Nefta » (nom complet à confirmer).
-8. « Partenaire du mécanisme de SHANTI à Nefta » est repris de l'article Trai'ELLE publié ; la fiche indique le programme TAGHYIR. Rôle exact de SHANTI dans ces trois jours à préciser si besoin.
-9. Photos non retenues : la remise d'un trophée (deux personnes identifiables, non nommées) et les mascottes de personnages de dessin animé.
--->
 Le 30 novembre, au Centre Abou Ali Essouni de Nefta, des cadres et des agent·es d'associations du gouvernorat de Tozeur ont consacré une journée de formation à l'adolescence. Ces associations accompagnent des personnes en situation de handicap ; la formation portait sur « les changements comportementaux à l'adolescence chez les personnes en situation de handicap ». Elle devait permettre aux équipes de mieux saisir les spécificités de cet âge et les changements de comportement qui peuvent l'accompagner, puis d'ajuster leurs pratiques d'encadrement et d'accompagnement.
 
 ![Un homme debout présente un support projeté au mur, en arabe. À gauche, une participante prend des notes. Autour, des kakémonos du Centre Abou Ali Essouni, de SHANTI et de TAGHYIR, et un tableau de papier.](/assets/img/articles/nefta-handicap-formation-presentation.jpg)
