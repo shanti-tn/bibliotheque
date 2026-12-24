@@ -16,13 +16,13 @@ mots_cles:
   - TAGHYIR
 published: false
 ---
-Le 30 novembre, au Centre Abou Ali Essouni de Nefta, des cadres et des agent·es d'associations du gouvernorat de Tozeur ont consacré une journée de formation à l'adolescence. Ces associations accompagnent des personnes en situation de handicap ; la formation portait sur « les changements comportementaux à l'adolescence chez les personnes en situation de handicap ». Elle devait permettre aux équipes de mieux saisir les spécificités de cet âge et les changements de comportement qui peuvent l'accompagner, puis d'ajuster leurs pratiques d'encadrement et d'accompagnement.
+Le 30 novembre, à Nefta, le Centre Abou Ali Essouni a réuni des encadrant·es de sept associations du gouvernorat de Tozeur qui accompagnent des personnes en situation de handicap. La formation portait sur « les changements comportementaux à l'adolescence chez les personnes en situation de handicap ». Deux volets ont structuré la session : les comportements humains positifs et la manière de transmettre l'information à la personne accompagnée. Elle devait aider les équipes à mieux saisir les spécificités de cet âge et à ajuster leurs pratiques d'encadrement.
 
 ![Un homme debout présente un support projeté au mur, en arabe. À gauche, une participante prend des notes. Autour, des kakémonos du Centre Abou Ali Essouni, de SHANTI et de TAGHYIR, et un tableau de papier.](/assets/img/articles/nefta-handicap-formation-presentation.jpg)
 
 *Présentation pendant la formation sur l'adolescence et les changements de comportement.*
 
-Cette journée ouvrait trois jours d'activités organisés par le Centre Abou Ali Essouni, en partenariat avec SHANTI, à l'occasion de la Journée internationale des personnes handicapées. Le centre est partenaire du mécanisme territorial de SHANTI à Nefta, dans le cadre de TAGHYIR. Les deux jours suivants étaient consacrés aux enfants.
+Cette formation ouvrait trois jours d'activités organisés par le Centre Abou Ali Essouni, en partenariat avec SHANTI, à l'occasion de la Journée internationale des personnes handicapées. Le centre est partenaire du mécanisme territorial de SHANTI à Nefta, dans le cadre de TAGHYIR. Les deux jours suivants étaient consacrés aux enfants.
 
 ## Au complexe sportif, puis sur scène
 
