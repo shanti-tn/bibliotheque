@@ -1,12 +1,23 @@
 ---
-title: "Trois jours avec le Centre Abou Ali Essouni, à Nefta"
+published: true
+title: Trois jours avec le Centre Abou Ali Essouni, à Nefta
 date: 2026-12-18
 theme: Jeunesse
 region: Nefta
-resume: "Autour de la Journée internationale des personnes handicapées, le Centre Abou Ali Essouni de Nefta et SHANTI ont réuni les équipes associatives du gouvernorat de Tozeur pour une formation sur l'adolescence, puis les enfants pour une journée sportive et une cérémonie de clôture."
+resume: >-
+  Autour de la Journée internationale des personnes handicapées, le Centre Abou
+  Ali Essouni de Nefta et SHANTI ont réuni les équipes associatives du
+  gouvernorat de Tozeur pour une formation sur l'adolescence, puis les enfants
+  pour une journée sportive et une cérémonie de clôture.
 image: /assets/img/articles/nefta-handicap-formation-equipes.jpg
-image_alt: "Dans une salle aux murs roses, des participantes et des participants assis·es autour de tables en U couvertes de nappes bordeaux écoutent un homme debout qui leur parle. Au mur, une banderole de la Journée internationale des personnes handicapées."
-image_legende: "Formation des équipes associatives du gouvernorat de Tozeur, le 30 novembre, à Nefta."
+image_alt: >-
+  Dans une salle aux murs roses, des participantes et des participants assis·es
+  autour de tables en U couvertes de nappes bordeaux écoutent un homme debout
+  qui leur parle. Au mur, une banderole de la Journée internationale des
+  personnes handicapées.
+image_legende: >-
+  Formation des équipes associatives du gouvernorat de Tozeur, le 30 novembre, à
+  Nefta.
 mots_cles:
   - Abou Ali Essouni
   - Nefta
@@ -14,7 +25,6 @@ mots_cles:
   - handicap
   - adolescence
   - TAGHYIR
-published: false
 ---
 Le 30 novembre, à Nefta, le Centre Abou Ali Essouni a réuni des encadrant·es de sept associations du gouvernorat de Tozeur qui accompagnent des personnes en situation de handicap. La formation portait sur « les changements comportementaux à l'adolescence chez les personnes en situation de handicap ». Deux volets ont structuré la session : les comportements humains positifs et la manière de transmettre l'information à la personne accompagnée. Elle devait aider les équipes à mieux saisir les spécificités de cet âge et à ajuster leurs pratiques d'encadrement.
 
