@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: >-
   Cérémonie de clôture : le parcours de formation des femmes de la Coopérative
   Ideeyet et de Beity
