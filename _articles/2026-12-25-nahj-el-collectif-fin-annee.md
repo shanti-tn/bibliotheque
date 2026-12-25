@@ -1,4 +1,5 @@
 ---
+published: true
 title: Nahj el Collectif fête la fin d'année rue du Niger
 date: 2026-12-25
 theme: Événement
@@ -20,7 +21,6 @@ mots_cles:
   - poterie de Sejnane
   - L'artisanerie
   - coffrets cadeaux
-published: false
 ---
 <!-- À VÉRIFIER :
 - Le déroulé de la fiche est rédigé comme un programme (« proposer un atelier… », « invitation d'exposant·es… »). L'article le reprend au passé : confirmer que l'atelier de poterie de Sejnane, le lancement des coffrets et les stands ont bien eu lieu ainsi.
@@ -57,4 +57,4 @@ Dans la cour, des exposant·es invité·es pour l'occasion présentaient leurs c
 
 *Un stand de produits de soin.*
 
-Le même jour, à Shanti, les participantes de la formation en cuisine et pâtisserie recevaient leurs attestations et servaient leur première pause café professionnelle. [Lire l'article](/articles/cloture-formation-cuisine-patisserie/).
+Le même jour, à Shanti, les participantes de la formation en cuisine et pâtisserie de la coopérative Ideeyet et de l’association Beity recevaient leurs attestations et assuraient leur première pause-café professionnelle. [Lire l'article](/articles/cloture-formation-cuisine-patisserie/).
