@@ -22,12 +22,6 @@ mots_cles:
   - L'artisanerie
   - coffrets cadeaux
 ---
-<!-- À VÉRIFIER :
-- Le déroulé de la fiche est rédigé comme un programme (« proposer un atelier… », « invitation d'exposant·es… »). L'article le reprend au passé : confirmer que l'atelier de poterie de Sejnane, le lancement des coffrets et les stands ont bien eu lieu ainsi.
-- L'annonce Instagram cite un marché paysan avec l'Association Tunisienne de Permaculture, la projection d'un film sur l'agroécologie et un food corner. Ces éléments viennent d'un document préparé avant l'événement (C-010) : ils ne sont pas dans l'article. Les ajouter si Bahija confirme qu'ils ont eu lieu.
-- Photos : images tirées de la vidéo (1080 px de large), donc un peu douces. Légendes à confirmer (nom de l'animatrice de l'atelier de poterie, nom des stands).
-- La fiche indique « Lieu : Shanti » ; l'article écrit « rue du Niger, à Tunis », comme l'article de novembre.
--->
 
 Le 12 décembre, la rue du Niger, à Tunis, a accueilli le marché de fin d'année de Nahj el Collectif. Un mois après l'[édition d'automne](/articles/nahj-el-collectif-novembre/), le collectif donnait de nouveau rendez-vous au public, cette fois pour les achats des fêtes.
 
