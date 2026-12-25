@@ -11,11 +11,7 @@ resume: >-
   cuisine et pâtisserie ont reçu leurs attestations et servi aux invité·es une
   pause café qu'elles avaient conçue et préparée, leur première prestation de
   traiteur.
-image: /assets/img/articles/formation-cuisine-certificat.jpg
-image_alt: >-
-  Une femme souriante tient son attestation, entourée d'un homme en chemise à
-  carreaux et d'un chef en veste blanche, devant un écran et des kakémonos.
-image_legende: Remise des attestations, le 12 décembre, à Shanti.
+image: /assets/img/articles/3.png
 mots_cles:
   - formation
   - cuisine
