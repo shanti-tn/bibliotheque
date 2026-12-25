@@ -1,6 +1,8 @@
 ---
 published: true
-title: Une pause café pour clore la formation en cuisine et pâtisserie
+title: >-
+  Cérémonie de clôture : le parcours de formation des femmes de la Coopérative
+  Ideeyet et de Beity
 date: 2026-12-25
 theme: Formation
 region: Grand Tunis
