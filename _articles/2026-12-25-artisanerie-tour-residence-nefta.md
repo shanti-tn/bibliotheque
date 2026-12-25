@@ -23,8 +23,6 @@ mots_cles:
   - tissage
   - biomatériaux
 ---
-Du 17 au 21 décembre, Dar el Mensej, à Nefta, a accueilli une résidence qui réunissait de jeunes designers et des artisanes et artisans du réseau de L'artisanerie, avec Collectif Créatif.
-
 Ces designers travaillent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région de Nefta.
 
 ![](/assets/img/articles/4g5a0060.jpg)
