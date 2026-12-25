@@ -1,6 +1,6 @@
 ---
 published: true
-title: Nahj el Collectif fête la fin d'année rue du Niger
+title: Nahj el Collectif fête la fin d'année
 date: 2026-12-25
 theme: Événement
 region: Grand Tunis
@@ -22,7 +22,6 @@ mots_cles:
   - L'artisanerie
   - coffrets cadeaux
 ---
-
 Le 12 décembre, la rue du Niger, à Tunis, a accueilli le marché de fin d'année de Nahj el Collectif. Un mois après l'[édition d'automne](/articles/nahj-el-collectif-novembre/), le collectif donnait de nouveau rendez-vous au public, cette fois pour les achats des fêtes.
 
 Le marché offre aux artisan·es, aux créatrices et créateurs et aux productrices et producteurs locaux un lieu pour vendre directement leur travail et se faire connaître du grand public.
