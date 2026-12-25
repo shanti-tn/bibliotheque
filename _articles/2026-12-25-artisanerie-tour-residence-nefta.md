@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Dar El Mensej : Designers et artisan·es en résidence"
 date: 2026-12-25
 theme: Artisanat
