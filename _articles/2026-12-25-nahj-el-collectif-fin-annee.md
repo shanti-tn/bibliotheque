@@ -5,9 +5,9 @@ date: 2026-12-25
 theme: Événement
 region: Grand Tunis
 resume: >-
-  Le 12 décembre, Nahj el Collectif a réuni artisan·es, créatrices et créateurs
-  rue du Niger, à Tunis, pour un marché de fin d'année : poterie de Sejnane,
-  coffrets cadeaux de L'artisanerie et idées cadeaux pour les fêtes.
+  Le 12 décembre, la rue du Niger, à Tunis, a accueilli le marché de fin d'année
+  de Nahj el Collectif. Un mois après l'édition d'automne, le collectif donnait
+  de nouveau rendez-vous au public, cette fois pour les achats des fêtes.
 image: /assets/img/articles/nahj-fin-annee-stands.jpg
 image_alt: >-
   Dans une cour arborée, sous des parasols, des visiteuses et des visiteurs
