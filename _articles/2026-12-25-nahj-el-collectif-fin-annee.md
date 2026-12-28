@@ -1,5 +1,5 @@
 ---
-published: true
+published: false
 title: Nahj el Collectif fête la fin d'année
 date: 2026-12-25
 theme: Événement
