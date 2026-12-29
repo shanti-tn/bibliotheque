@@ -6,9 +6,8 @@ theme: Artisanat
 region: Nefta
 resume: >-
   En décembre, Collectif Créatif et L'artisanerie, en collaboration avec In
-  Nefta, ont réuni dans le Jérid des étudiant·es designers et des artisanes et
-  artisans, pour croiser leurs savoir-faire et chercher ensemble des pistes de
-  produits.
+  Nefta, ont réuni dans le Jérid des designers et des artisan·es, pour croiser
+  leurs savoir-faire et chercher ensemble des pistes de produits.
 image: /assets/img/articles/4g5a0060.jpg
 image_legende: Dar El Mensej - Nefta
 mots_cles:
@@ -21,7 +20,7 @@ mots_cles:
   - tissage
   - biomatériaux
 ---
-En décembre, Collectif Créatif et L'artisanerie ont organisé ensemble une résidence dans le Jérid, en collaboration avec In Nefta. Pendant une semaine, des étudiant·es designers de Collectif Créatif ont travaillé avec des artisanes et artisans du réseau de L'artisanerie, entre Nefta, El Mensej et Tozeur.
+En décembre, Collectif Créatif et L'artisanerie ont organisé ensemble une résidence dans le Jérid, en collaboration avec In Nefta. Pendant une semaine, des designers de Collectif Créatif ont travaillé avec des artisan·es du réseau de L'artisanerie, à Nefta et à Tozeur.
 
 Ces designers travaillent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région.
 
@@ -41,7 +40,7 @@ Le principe : s'appuyer sur les formes et les techniques que les artisan·es pra
 
 *Fabrication de la brique de Nefta.*
 
-À Dar El Mensej, elles et ils ont travaillé avec les tisseuses et les artisanes du skhab et du saaf, autour de quatre ateliers : éco-print, teinture, biomatériaux et tissage.
+À Dar El Mensej, la maison des artisanes de Nefta, elles et ils ont travaillé avec les tisseuses et les artisanes du skhab et du saaf, autour de quatre ateliers : éco-print, teinture, biomatériaux et tissage.
 
 ![Deux jeunes femmes examinent de près un petit métier à tisser en bois, où quelques rangs de laine sont déjà tissés.](/assets/img/articles/artisanerie-tour-metier.jpg)
 
@@ -49,7 +48,7 @@ Le principe : s'appuyer sur les formes et les techniques que les artisan·es pra
 
 À Tozeur et dans les environs, la résidence est allée à la rencontre des artisan·es des tiges de palmier et de la vannerie. Dans l'atelier de Taieb Radhouani, les designers ont découvert le travail du smar, de l'arjoun et le tissage des tiges de palmier, la tiga.
 
-Un dernier échange, à Dar Nefta, a permis de revenir sur les expérimentations, sur ce que chacun·e a appris et sur les collaborations possibles. Les pistes nées de ces journées pourront se prolonger en collaborations et en prototypes, pour les artisan·es, pour les étudiant·es designers et pour L'artisanerie.
+Un dernier échange, à Dar Nefta, a permis de revenir sur les expérimentations, sur ce que chacun·e a appris et sur les collaborations possibles. Les pistes nées de ces journées pourront se prolonger en collaborations et en prototypes, pour les artisan·es, pour les designers et pour L'artisanerie.
 
 ![](/assets/img/articles/4g5a0050.jpg)
 
