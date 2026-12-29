@@ -20,9 +20,7 @@ mots_cles:
   - tissage
   - biomatériaux
 ---
-En décembre, Collectif Créatif et L'artisanerie ont organisé ensemble une résidence dans le Jérid, en collaboration avec In Nefta. Pendant une semaine, des designers de Collectif Créatif ont travaillé avec des artisan·es du réseau de L'artisanerie, à Nefta et à Tozeur.
-
-Ces designers travaillent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région.
+Pendant une semaine, à Nefta et à Tozeur, les designers de Collectif Créatif ont travaillé avec des artisan·es du réseau de L'artisanerie. Leurs recherches portent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région.
 
 ![](/assets/img/articles/artisanerie-tour-tissage.jpg)
 
