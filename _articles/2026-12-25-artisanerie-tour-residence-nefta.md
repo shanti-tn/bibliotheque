@@ -47,7 +47,7 @@ Le principe : s'appuyer sur les formes et les techniques que les artisan·es pra
 
 À Tozeur et dans les environs, la résidence est allée à la rencontre des artisan·es des tiges de palmier et de la vannerie. Dans l'atelier de Taieb Radhouani, les designers ont découvert le travail du smar, de l'arjoun et le tissage des tiges de palmier, la tiga.
 
-Un dernier échange, à In Nefta, a permis de revenir sur les expérimentations, sur ce que chacun·e a appris et sur les collaborations possibles. Les pistes nées de ces journées pourront se prolonger en collaborations et en prototypes, pour les artisan·es, pour les étudiant·es designers et pour L'artisanerie.
+Un dernier échange, à Dar Nefta, a permis de revenir sur les expérimentations, sur ce que chacun·e a appris et sur les collaborations possibles. Les pistes nées de ces journées pourront se prolonger en collaborations et en prototypes, pour les artisan·es, pour les étudiant·es designers et pour L'artisanerie.
 
 ![](/assets/img/articles/4g5a0050.jpg)
 
