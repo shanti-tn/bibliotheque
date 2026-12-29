@@ -5,9 +5,10 @@ date: 2026-12-25
 theme: Artisanat
 region: Nefta
 resume: >-
-  En décembre, Collectif Créatif et L'artisanerie ont réuni dans le Jérid des
-  étudiant·es designers et des artisanes et artisans, pour croiser leurs
-  savoir-faire et chercher ensemble des pistes de produits.
+  En décembre, Collectif Créatif et L'artisanerie, en collaboration avec In
+  Nefta, ont réuni dans le Jérid des étudiant·es designers et des artisanes et
+  artisans, pour croiser leurs savoir-faire et chercher ensemble des pistes de
+  produits.
 image: /assets/img/articles/4g5a0060.jpg
 image_legende: Dar El Mensej - Nefta
 mots_cles:
@@ -15,11 +16,12 @@ mots_cles:
   - Collectif Créatif
   - Dar el Mensej
   - Nefta
+  - In Nefta
   - design
   - tissage
   - biomatériaux
 ---
-En décembre, Collectif Créatif et L'artisanerie ont organisé ensemble une résidence dans le Jérid. Pendant une semaine, des étudiant·es designers de Collectif Créatif ont travaillé avec des artisanes et artisans du réseau de L'artisanerie, entre Nefta, El Mensej et Tozeur.
+En décembre, Collectif Créatif et L'artisanerie ont organisé ensemble une résidence dans le Jérid, en collaboration avec In Nefta. Pendant une semaine, des étudiant·es designers de Collectif Créatif ont travaillé avec des artisanes et artisans du réseau de L'artisanerie, entre Nefta, El Mensej et Tozeur.
 
 Ces designers travaillent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région.
 
