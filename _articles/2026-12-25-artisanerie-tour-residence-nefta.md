@@ -5,9 +5,9 @@ date: 2026-12-25
 theme: Artisanat
 region: Nefta
 resume: >-
-  Du 17 au 21 décembre, Dar el Mensej a accueilli de jeunes designers et des
-  artisanes et artisans du réseau de L'artisanerie, avec Collectif Créatif, pour
-  croiser leurs savoir-faire et chercher ensemble des pistes de produits.
+  Du 17 au 21 décembre, Dar el Mensej a accueilli des étudiant·es designers de
+  Collectif Créatif et des artisanes et artisans du réseau de L'artisanerie,
+  pour croiser leurs savoir-faire et chercher ensemble des pistes de produits.
 image: /assets/img/articles/4g5a0060.jpg
 image_legende: Dar El Mensej - Nefta
 mots_cles:
@@ -19,6 +19,8 @@ mots_cles:
   - tissage
   - biomatériaux
 ---
+Du 17 au 21 décembre, Dar el Mensej, à Nefta, a accueilli une résidence qui réunissait des étudiant·es designers de Collectif Créatif et des artisanes et artisans du réseau de L'artisanerie.
+
 Ces designers travaillent sur les ressources locales : fibres naturelles, teinture végétale, déchets organiques, biomatériaux. La résidence devait les aider à transformer ces expérimentations en pistes de création, au contact des savoir-faire de la région de Nefta.
 
 ![](/assets/img/articles/artisanerie-tour-tissage.jpg)
@@ -35,8 +37,6 @@ Les designers ont d'abord rendu visite aux artisan·es du réseau à Nefta : le 
 
 ![](/assets/img/articles/4g5a0116.jpg)
 
-/
-
 *Fabrication de la brique de Nefta.*
 
 Avec les tisserandes de Mensej, designers et artisanes ont ensuite cherché comment associer le tissage aux techniques d'impression et de décoration.
@@ -45,7 +45,7 @@ Avec les tisserandes de Mensej, designers et artisanes ont ensuite cherché comm
 
 *Atelier de tissage à Dar el Mensej.*
 
-La résidence devait enfin permettre à L'artisanerie de repérer des collaborations possibles et des pièces à prototyper avec son réseau d'artisan·es.
+Les pistes nées de ces journées pourront se prolonger en collaborations et en prototypes, pour les artisan·es, pour les étudiant·es designers et pour L'artisanerie.
 
 ![](/assets/img/articles/4g5a0050.jpg)
 
